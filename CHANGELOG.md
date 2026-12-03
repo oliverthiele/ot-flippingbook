@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.1] — 2026-12-03
+
 ### Changed
 
 - Remove `ext_emconf.php`: TYPO3 14.2+ reads the extension metadata from
@@ -99,7 +101,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - FlexForm for book selection and optional start page
 - Extension Configuration for configurable base directory
 
-[Unreleased]: https://github.com/oliverthiele/ot-flippingbook/compare/v3.0.0...HEAD
+[Unreleased]: https://github.com/oliverthiele/ot-flippingbook/compare/v3.0.1...HEAD
+[3.0.1]: https://github.com/oliverthiele/ot-flippingbook/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/oliverthiele/ot-flippingbook/compare/v2.1.2...v3.0.0
 [2.1.2]: https://github.com/oliverthiele/ot-flippingbook/compare/v2.1.1...v2.1.2
 [2.1.1]: https://github.com/oliverthiele/ot-flippingbook/compare/v2.1.0...v2.1.1
