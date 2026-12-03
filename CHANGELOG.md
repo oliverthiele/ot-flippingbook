@@ -13,6 +13,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `composer.json` in classic mode as well (#108345), so the version and
   `providesPackages` are declared there now
 
+### Fixed
+
+- Remove the CDATA section from `<f:comment>` in the layout. Fluid 5 no
+  longer strips it, so it commented nothing out and logged a deprecation on
+  every render; the HTML comment inside stays. Its example of `<f:layout>`
+  is written without angle brackets, since Fluid would read the tag even
+  inside the comment
+
 ## [3.0.0] — 2026-07-31
 
 ### Changed
