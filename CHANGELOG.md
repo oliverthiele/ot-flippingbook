@@ -5,6 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+## [3.0.1] — 2026-12-03
+
+### Changed
+
+- Remove `ext_emconf.php`: TYPO3 14.2+ reads the extension metadata from
+  `composer.json` in classic mode as well (#108345), so the version and
+  `providesPackages` are declared there now
+
+### Fixed
+
+- Remove the CDATA section from `<f:comment>` in the layout. Fluid 5 no
+  longer strips it, so it commented nothing out and logged a deprecation on
+  every render; the HTML comment inside stays. Its example of `<f:layout>`
+  is written without angle brackets, since Fluid would read the tag even
+  inside the comment
+
 ## [3.0.0] — 2026-07-31
 
 ### Changed
@@ -83,6 +101,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - FlexForm for book selection and optional start page
 - Extension Configuration for configurable base directory
 
+[Unreleased]: https://github.com/oliverthiele/ot-flippingbook/compare/v3.0.1...HEAD
+[3.0.1]: https://github.com/oliverthiele/ot-flippingbook/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/oliverthiele/ot-flippingbook/compare/v2.1.2...v3.0.0
 [2.1.2]: https://github.com/oliverthiele/ot-flippingbook/compare/v2.1.1...v2.1.2
 [2.1.1]: https://github.com/oliverthiele/ot-flippingbook/compare/v2.1.0...v2.1.1
